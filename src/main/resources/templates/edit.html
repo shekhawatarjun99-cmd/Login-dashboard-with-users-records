@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit User</title>
+</head>
+<body>
+
+<h2>Edit User</h2>
+
+<form action="/update" method="post">
+
+    <input type="hidden" name="id" th:value="${user.id}">
+
+    Username:
+    <input type="text"
+           name="username"
+           th:value="${user.username}">
+    <br><br>
+
+    Password:
+    <input type="text"
+           name="password"
+           th:value="${user.password}">
+    <br><br>
+
+    <button type="submit">
+        Update
+    </button>
+
+</form>
+
+</body>
+</html>
