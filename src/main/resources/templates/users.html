@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Users</title>
+</head>
+<body>
+
+<h2>All Users</h2>
+
+<table border="1">
+
+<tr th:each="user : ${users}">
+    <td th:text="${user.id}"></td>
+    <td th:text="${user.username}"></td>
+
+    <td>
+       <td>
+    <a th:href="@{/edit/{id}(id=${user.id})}">Edit</a>
+
+    <a th:href="@{/delete/{id}(id=${user.id})}">Delete</a>
+</td>
+    </td>
+</tr>
+</table>
+
+</body>
+</html>
